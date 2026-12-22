@@ -1,12 +1,12 @@
 {
-    "version": "1.2.0",
+    "version": "1.3.1",
     "description": "Native SQL client for PostgreSQL, MySQL and SQLite",
     "homepage": "https://cesarbretana.com/yadbc/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bretanac93/yadbc/releases/download/v1.2.0/yadbc-windows-x86_64.zip",
-            "hash": "d97696473c1a69c5cb822dfcd727734b4ee8dd2add726d0d3f7026fa5c35c1ff"
+            "url": "https://github.com/bretanac93/yadbc/releases/download/v1.3.1/yadbc-windows-x86_64.zip",
+            "hash": "20535905449a0183bc9a0f417bfa2bd3020b68d5f6ed20735fb9fd6a88f18c71"
         }
     },
     "bin": ["yadbc.exe", "yadbc-mcp.exe"],
